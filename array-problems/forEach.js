@@ -5,15 +5,13 @@ numbers.forEach(number => console.log(number));
 
 // 2-mashq: Arraydagi ismlar va ularning indekslarini chiqaring.
 const names = ["Ali", "Vali", "Sardor", "Aziz"];
-names.forEach((name, index) => console.log(index, name));
+names.forEach( (name, index) => console.log(index, name) );
 
 
 // 3-mashq: Arraydagi barcha sonlarni 3 ga ko‘paytirib, asl arrayni o‘zgartiring. Kutilgan natija: [6, 12, 18, 24]
 const integers = [2, 4, 6, 8];
 
-integers.forEach((integer, index, array) => {
-    array[index] = integer * 3;
-})
+integers.forEach( (integer, index, array) => array[index] = integer * 3 );
 
 console.log(integers);
 
